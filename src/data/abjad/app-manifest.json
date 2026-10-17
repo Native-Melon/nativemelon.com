@@ -2175,6 +2175,39 @@
       }
     },
     {
+      "id": "catch",
+      "parent": "arcade",
+      "kind": "activity",
+      "route": "Catch",
+      "titleKey": "games.catch.title",
+      "tier": "premium",
+      "tokenCost": 1,
+      "summary": {
+        "en": "Slide the basket to catch falling fruit and dodge the bombs and bugs. A Premium game; costs 1 token per play.",
+        "ar": "حرّك السلّة لالتقاط الفاكهة المتساقطة وتجنّب القنابل والحشرات. لعبة مميزة؛ تكلّف تذكرة واحدة لكل جولة."
+      },
+      "howToPlay": {
+        "en": [
+          "Spend a token to start (Premium only).",
+          "Drag your finger to move the basket.",
+          "Catch the fruit, but dodge the bombs and bugs."
+        ],
+        "ar": [
+          "أنفق تذكرة لتبدأ (لمشتركي النسخة المميزة فقط).",
+          "اسحب بإصبعك لتحريك السلّة.",
+          "التقط الفاكهة وتجنّب القنابل والحشرات."
+        ]
+      },
+      "teaches": {
+        "en": "Hand-eye coordination and quick reactions.",
+        "ar": "التآزر بين اليد والعين وسرعة الاستجابة."
+      },
+      "title": {
+        "en": "Catch the Fruit",
+        "ar": "التقط الفاكهة"
+      }
+    },
+    {
       "id": "arcade-leaderboard",
       "parent": "arcade",
       "kind": "feature",

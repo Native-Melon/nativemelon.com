@@ -1,0 +1,54 @@
+{
+  "startAtBottom": true,
+  "hotspots": [
+    {
+      "childId": "path-words",
+      "x": 30.4,
+      "y": 3.71,
+      "w": 39.2,
+      "h": 0.61
+    },
+    {
+      "childId": "path-syllables",
+      "x": 20.6,
+      "y": 25.51,
+      "w": 58.8,
+      "h": 0.61
+    },
+    {
+      "childId": "path-vowels",
+      "x": 22.6,
+      "y": 34.3,
+      "w": 54.8,
+      "h": 0.61
+    },
+    {
+      "childId": "world-sea",
+      "x": 25.6,
+      "y": 50.3,
+      "w": 48.8,
+      "h": 0.61
+    },
+    {
+      "childId": "world-mountain",
+      "x": 18.4,
+      "y": 66.29,
+      "w": 63.4,
+      "h": 0.61
+    },
+    {
+      "childId": "world-oasis",
+      "x": 23.4,
+      "y": 82.28,
+      "w": 53.2,
+      "h": 0.61
+    },
+    {
+      "childId": "world-desert",
+      "x": 21.8,
+      "y": 98.28,
+      "w": 56.4,
+      "h": 0.61
+    }
+  ]
+}

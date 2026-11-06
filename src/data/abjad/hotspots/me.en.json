@@ -1,0 +1,33 @@
+{
+  "startAtBottom": false,
+  "hotspots": [
+    {
+      "childId": "progress",
+      "x": 5.0,
+      "y": 17.1,
+      "w": 90.0,
+      "h": 6.97
+    },
+    {
+      "childId": "profiles",
+      "x": 5.0,
+      "y": 58.71,
+      "w": 90.0,
+      "h": 6.97
+    },
+    {
+      "childId": "alphabet-grid",
+      "x": 5.0,
+      "y": 67.0,
+      "w": 90.0,
+      "h": 6.97
+    },
+    {
+      "childId": "settings",
+      "x": 5.0,
+      "y": 75.3,
+      "w": 90.0,
+      "h": 6.97
+    }
+  ]
+}

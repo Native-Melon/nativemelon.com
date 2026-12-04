@@ -4,11 +4,12 @@ import { navigate } from "gatsby";
 import Layout from "../layout";
 import NarrationPanel from "./NarrationPanel";
 import Overview from "./Overview";
+import PromoVideo from "./PromoVideo";
 import { LeafPane, ScreenPane } from "./panes";
 import { AbxContext, useIsoLayoutEffect, useReducedMotion } from "./context";
 import { T } from "../../lib/abjad/ui";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faInstagram, faFacebookF } from "@fortawesome/free-brands-svg-icons";
+import { faInstagram, faFacebookF, faYoutube } from "@fortawesome/free-brands-svg-icons";
 import { STORE_FALLBACK, SOCIAL_LINKS } from "../../config/abjad";
 import { createTree } from "../../lib/abjad/tree";
 // The webpack loader in config/abjad/manifest-loader.js ships only the public fields of the manifest.
@@ -142,7 +143,8 @@ export default function ExploreShell({ pageContext, location }) {
   /* Escape: close the overview, else go back */
   React.useEffect(() => {
     const onKey = (e) => {
-      if (e.key !== "Escape") return;
+      // an open <dialog> (the promo video) takes Escape for itself
+      if (e.key !== "Escape" || document.querySelector("dialog[open]")) return;
       if (overview) { setOverview(false); return; }
       const s = navRef.current.stack;
       if (s.length > 1) navigate(tree.urlOf(s[s.length - 2]), { state: { abx: "pop" } });
@@ -178,6 +180,8 @@ export default function ExploreShell({ pageContext, location }) {
             <div className="abx-social">
               <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Abjad on Instagram"><FontAwesomeIcon icon={faInstagram} /></a>
               <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" aria-label="Abjad on Facebook"><FontAwesomeIcon icon={faFacebookF} /></a>
+              <a href={SOCIAL_LINKS.youtube} target="_blank" rel="noopener noreferrer" aria-label="Abjad on YouTube"><FontAwesomeIcon icon={faYoutube} /></a>
+              <PromoVideo lang={lang} />
             </div>
           </div>
         </header>

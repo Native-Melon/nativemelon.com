@@ -22,4 +22,8 @@ export const clipUrl = (id, ext) => `${MEDIA_BASE_URL}/${id}.${ext}`;
 export const SOCIAL_LINKS = {
   instagram: "https://www.instagram.com/get.abjad/",
   facebook: "https://www.facebook.com/people/Abjad-Learn-Arabic-Letters/61591922849915/",
+  youtube: "https://www.youtube.com/@abjad-app",
 };
+
+// Main app promo, a vertical YouTube Short.
+export const PROMO_VIDEO_ID = "viv7cVBMtt4";
